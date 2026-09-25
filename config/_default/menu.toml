@@ -6,8 +6,8 @@ url = "https://github.com/The-Old-Cat"
 icon = "brand-github"
 
 [[social]]
-identifier = "telegramm"
-name = "Telegramm"
+identifier = "telegram"
+name = "Telegram"
 url = "https://t.me/Art_Kovale"
 [social.params]
 icon = "brand-tg"
