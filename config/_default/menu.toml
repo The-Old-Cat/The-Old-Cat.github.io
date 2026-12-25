@@ -11,3 +11,9 @@ name = "Telegram"
 url = "https://t.me/Art_Kovale"
 [social.params]
 icon = "brand-tg"
+
+[[main]]
+identifier = "documentation"
+name = "Документация"
+url = "/documentation/"
+weight = 5
